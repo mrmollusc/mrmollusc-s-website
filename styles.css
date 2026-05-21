@@ -1,0 +1,88 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100vh; /* Fills at least 100% of the viewport height */
+}
+
+#grad {
+  background-image: linear-gradient(to right, rgb(27, 0, 86) , rgb(97, 3, 81), rgb(4, 81, 119));
+}
+
+#rect1 {
+  top:250px;
+  left:250px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Mozilla Text";
+  color:black;
+}
+
+#rect2 {
+  top:250px;
+  left:510px;
+  display: flex;
+  text-align: center;
+  align-items: center;
+  font-family: "Mozilla Text";
+  color:rgb(255, 255, 255);
+}
+
+#rect3 {
+  top:250px;
+  left:770px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Mozilla Text";
+  color:black;
+}
+
+#rect4 {
+  top:250px;
+  left:1030px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Mozilla Text";
+  color:rgb(255, 255, 255);
+}
+
+.rectangle1 {
+  width: 250px;
+  height: 250px;
+  position: absolute;
+  background: rgba(255, 255, 255, 0.6); 
+  border-radius: 10px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0px 20px rgba(0, 0, 0, 0.3);
+  transition: all 0.5s ease-in-out;
+}
+
+.rectangle2 {
+  width: 250px;
+  height: 250px;
+  position: absolute;
+  background: rgba(0, 0, 0, 0.6); 
+  border-radius: 10px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0px 20px rgba(255, 255, 255, 0.3);
+  transition: all 0.5s ease-in-out;
+}
+
+.rectangle1:hover {
+  background-color: rgba(255, 255, 255, 0.9);
+  transform: scale(1.05);
+}
+
+.rectangle2:hover {
+  background-color: rgba(0, 0, 0, 0.9);
+  transform: scale(1.05);
+}
+
+#clover_angry {
+  position: absolute;
+  left: 400px;
+  top: 400px;
+}
